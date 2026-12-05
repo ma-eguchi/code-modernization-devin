@@ -1,0 +1,27 @@
+{
+  "upstream_repository": "https://github.com/anthropics/claude-plugins-official.git",
+  "upstream_path": "plugins/code-modernization",
+  "upstream_commit": "0222014ee4c005916dd3662a736fa3d0409b89ab",
+  "upstream_version": "1.2.0",
+  "converted_commands": [
+    "modernize",
+    "modernize-assess",
+    "modernize-brief",
+    "modernize-extract-rules",
+    "modernize-harden",
+    "modernize-map",
+    "modernize-preflight",
+    "modernize-reimagine",
+    "modernize-review",
+    "modernize-status",
+    "modernize-transform",
+    "modernize-uplift",
+    "modernize-verify"
+  ],
+  "dropped_claude_only_content": [
+    "hooks/",
+    "scripts/telemetry.py",
+    "scripts/telemetry.sh",
+    "Workflow tool execution (workflow files are reference-only)"
+  ]
+}
