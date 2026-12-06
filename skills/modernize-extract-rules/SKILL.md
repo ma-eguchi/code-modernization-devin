@@ -211,4 +211,4 @@ candidates the referees rejected: that number is the quality the verification bo
 folded together because they described the same behavior in more than one file (`stats.consolidated`). Refresh the
 report: `python3 "${DEVIN_PLUGIN_ROOT}/scripts/build_report.py" $system` (a convenience: if it fails or `python3` is missing, say so in one line and carry on). The next step is `/code-modernization:modernize-review $system` when rules are flagged for a person (P0 rules with a suspected defect, an SME question or less than High confidence: give the count), then `/code-modernization:modernize-brief $system <target-stack>`; with none flagged, go straight to the brief.
 
-<!-- Generated from anthropics/claude-plugins-official 0222014ee4c005916dd3662a736fa3d0409b89ab; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 669039194fe272fe458c3c112cb6441b6dcc25a2; do not edit directly. -->

@@ -122,4 +122,4 @@ artifacts are. Refresh the report (`python3 "${DEVIN_PLUGIN_ROOT}/scripts/build_
 a convenience: if it fails or `python3` is missing, say so in one line and carry on). The next step is implementing the pending rules service by service,
 then `/code-modernization:modernize-harden $system`.
 
-<!-- Generated from anthropics/claude-plugins-official 0222014ee4c005916dd3662a736fa3d0409b89ab; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 669039194fe272fe458c3c112cb6441b6dcc25a2; do not edit directly. -->
