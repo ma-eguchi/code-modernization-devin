@@ -79,4 +79,4 @@ Give the exact command with everything filled in, for example
 headless run, read `${DEVIN_PLUGIN_ROOT}/skills/modernize-preflight/SKILL.md` and carry it out with those arguments as if they had
 typed it. After it finishes, name the next command.
 
-<!-- Generated from anthropics/claude-plugins-official 669039194fe272fe458c3c112cb6441b6dcc25a2; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official c089d18a459b7dbe7f9bef0b72051eff412c5f80; do not edit directly. -->
