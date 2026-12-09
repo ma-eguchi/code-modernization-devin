@@ -68,4 +68,4 @@ End with three lines:
   (`transform`, `uplift` or `reimagine`), then `verify` for what was built, then `harden`. Never call a
   built module done until `verify` says PROVEN and a person has signed it: put `verify` ahead of building the next module.
 
-<!-- Generated from anthropics/claude-plugins-official c089d18a459b7dbe7f9bef0b72051eff412c5f80; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 4f1a475e47fb7cc0cf237586d973cc3d14b2a9c2; do not edit directly. -->
