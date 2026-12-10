@@ -150,4 +150,4 @@ characterization test there). Removed or changed test files are a person's revie
 **PROVEN:** it is evidence, not approval. A named person signs `analysis/$system/VERIFICATION.md`; then the brief's next module, or
 `/code-modernization:modernize-harden $system`.
 
-<!-- Generated from anthropics/claude-plugins-official 4f1a475e47fb7cc0cf237586d973cc3d14b2a9c2; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 6500559ac0c6b14675505d038eb7a42e96efadb8; do not edit directly. -->

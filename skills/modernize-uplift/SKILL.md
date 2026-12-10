@@ -283,4 +283,4 @@ near-total API break: AngularJS to Angular, Python 2 to 3 with C extensions, ASP
 equivalent), that is a rewrite: stop and recommend `transform` or `reimagine`. The signal is the catalog's
 total touched sites against the size of the code.
 
-<!-- Generated from anthropics/claude-plugins-official 4f1a475e47fb7cc0cf237586d973cc3d14b2a9c2; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 6500559ac0c6b14675505d038eb7a42e96efadb8; do not edit directly. -->

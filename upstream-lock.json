@@ -1,7 +1,7 @@
 {
   "upstream_repository": "https://github.com/anthropics/claude-plugins-official.git",
   "upstream_path": "plugins/code-modernization",
-  "upstream_commit": "4f1a475e47fb7cc0cf237586d973cc3d14b2a9c2",
+  "upstream_commit": "6500559ac0c6b14675505d038eb7a42e96efadb8",
   "upstream_version": "1.2.0",
   "converted_commands": [
     "modernize",
