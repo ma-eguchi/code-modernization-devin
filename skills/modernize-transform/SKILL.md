@@ -126,4 +126,4 @@ Report: tests passing, cases executed, lines of legacy retired, where the artifa
 report (`python3 "${DEVIN_PLUGIN_ROOT}/scripts/build_report.py" $system`, a convenience: if it fails or `python3` is missing, say so in one line and carry on). The next step is the brief's next module, or `/code-modernization:modernize-harden $system`
 when the phase is done.
 
-<!-- Generated from anthropics/claude-plugins-official 6500559ac0c6b14675505d038eb7a42e96efadb8; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official c976f697a0dd0ea98e9836908c6954f490674239; do not edit directly. -->

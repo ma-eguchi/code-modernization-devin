@@ -202,4 +202,4 @@ Refresh the report: `python3 "${DEVIN_PLUGIN_ROOT}/scripts/build_report.py" $sys
 connections and description, pick a persona flow. The next step is
 `/code-modernization:modernize-extract-rules $system`.
 
-<!-- Generated from anthropics/claude-plugins-official 6500559ac0c6b14675505d038eb7a42e96efadb8; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official c976f697a0dd0ea98e9836908c6954f490674239; do not edit directly. -->

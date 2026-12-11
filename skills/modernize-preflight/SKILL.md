@@ -237,4 +237,4 @@ command:
 Print the table in the session too. End with the single most important fix if
 anything is red, and the next step: `/code-modernization:modernize-assess $system`.
 
-<!-- Generated from anthropics/claude-plugins-official 6500559ac0c6b14675505d038eb7a42e96efadb8; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official c976f697a0dd0ea98e9836908c6954f490674239; do not edit directly. -->
