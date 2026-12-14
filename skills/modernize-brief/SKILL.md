@@ -146,4 +146,4 @@ Refresh the report: `python3 "${DEVIN_PLUGIN_ROOT}/scripts/build_report.py" $sys
 explicitly approves** (use plan mode if the session supports it). This is the human control point, and
 "no objection" is not approval. After approval, the next step is Phase 1's command.
 
-<!-- Generated from anthropics/claude-plugins-official c976f697a0dd0ea98e9836908c6954f490674239; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a; do not edit directly. -->
