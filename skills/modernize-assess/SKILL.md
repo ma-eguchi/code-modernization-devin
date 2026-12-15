@@ -171,4 +171,4 @@ Refresh the report: `python3 "${DEVIN_PLUGIN_ROOT}/scripts/build_report.py" $sys
 (`analysis/$system/ASSESSMENT.md`, and the report at `analysis/$system/REPORT.html`) and
 that the next step is `/code-modernization:modernize-map $system`.
 
-<!-- Generated from anthropics/claude-plugins-official 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5; do not edit directly. -->
