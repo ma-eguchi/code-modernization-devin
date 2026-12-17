@@ -147,4 +147,4 @@ old ones, since they are what is still uncovered. Update `SECURITY_FINDINGS.md` 
 false-positive rate over everything judged, table, Coverage gaps) and draft and review hunks for any newly
 confirmed Critical or High finding as above.
 
-<!-- Generated from anthropics/claude-plugins-official 2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official 03ee161f621d745fa84a4b88e935cebdbf446fd3; do not edit directly. -->
