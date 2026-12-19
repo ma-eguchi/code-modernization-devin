@@ -46,4 +46,4 @@ Merge the answers into `analysis/$system/RULE_REVIEWS.json`, the same file the l
 
 Tell the person, in three lines: rules marked wrong or needing discussion are not settled; `brief` lists them as open questions and never builds a Behavior Contract on them; `transform` and `reimagine` will not pin a wrong rule as the oracle and stop on a P0 rule still under discussion. Then the next command: `/code-modernization:modernize-brief $system` (run it again if the brief exists and any rule changed), or the brief's next build command when the plan is already approved.
 
-<!-- Generated from anthropics/claude-plugins-official 03ee161f621d745fa84a4b88e935cebdbf446fd3; do not edit directly. -->
+<!-- Generated from anthropics/claude-plugins-official c9308d8f85c0dd11919e9c9620743e5246980241; do not edit directly. -->
