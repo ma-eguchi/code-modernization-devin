@@ -2,12 +2,9 @@ name: Sync upstream code-modernization plugin
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3 * * 1,4"
   workflow_dispatch:
   pull_request:
-  push:
-    branches-ignore:
-      - main
 
 permissions:
   contents: write
@@ -32,7 +29,7 @@ jobs:
         run: python3 tools/sync_upstream.py
 
       - name: Validate generated files are unchanged
-        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        if: github.event_name == 'pull_request'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             echo "Generated plugin is not reproducible from current upstream:"
